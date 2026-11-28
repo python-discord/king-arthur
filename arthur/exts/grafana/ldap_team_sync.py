@@ -19,6 +19,7 @@ GRAFANA_TO_LDAP_NAME_MAPPING = {
     "admins": "administrators",
     "moderators": "moderators",
     "core-developers": "coredevs",
+    "events-team": "events",
 }
 
 
