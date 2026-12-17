@@ -41,7 +41,9 @@ def setup_stdlib_logging() -> None:
 def setup_sentry() -> None:
     """Set up the Sentry logging integrations."""
     loguru_integration = LoguruIntegration(
-        level=LoggingLevels.DEBUG.value, event_level=LoggingLevels.WARNING.value
+        breadcrumb_level=LoggingLevels.DEBUG.value,
+        event_level=LoggingLevels.WARNING.value,
+        level=None,
     )
 
     sentry_sdk.init(
@@ -51,5 +53,6 @@ def setup_sentry() -> None:
         ],
         release=f"king-arthur@{GIT_SHA}",
         traces_sample_rate=0.5,
-        profiles_sample_rate=0.5,
+        profile_session_sample_rate=0.5,
+        profile_lifecycle="trace",
     )
