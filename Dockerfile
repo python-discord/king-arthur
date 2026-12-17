@@ -1,9 +1,9 @@
 ARG python_version=3.14-slim
-ARG ffmpeg_version=8.1
+ARG ffmpeg_version=9.1
 
 FROM mwader/static-ffmpeg:$ffmpeg_version AS ffmpeg
 FROM python:$python_version AS builder
-COPY --from=ghcr.io/astral-sh/uv:0.11 /uv /bin/
+COPY --from=ghcr.io/astral-sh/uv:0.13 /uv /bin/
 
 ENV UV_COMPILE_BYTECODE=1 \
   UV_LINK_MODE=copy
