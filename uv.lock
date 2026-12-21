@@ -714,7 +714,7 @@ requires-dist = [
     { name = "memray", marker = "sys_platform != 'win32'", specifier = "==1.21.0" },
     { name = "pydantic", specifier = "==2.14.4" },
     { name = "pydantic-settings", specifier = "==2.16.4" },
-    { name = "pydis-core", extras = ["voice"], specifier = "==11.11.0" },
+    { name = "pydis-core", extras = ["voice"], specifier = "==12.0.1" },
     { name = "pynacl", marker = "extra == 'voice'", specifier = "==1.6.2" },
     { name = "python-freeipa", specifier = "==1.0.10" },
     { name = "python-keycloak", specifier = "==7.1.1" },
@@ -1165,7 +1165,7 @@ wheels = [
 
 [[package]]
 name = "pydis-core"
-version = "11.11.0"
+version = "12.0.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiodns" },
@@ -1174,9 +1174,9 @@ dependencies = [
     { name = "python-dateutil" },
     { name = "statsd" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c2/30/5f38d8d5cace2d4026dcfbdcdbdb1c83d5514956509b4b544772185da5af/pydis_core-11.11.0.tar.gz", hash = "sha256:c90e9c4a07ea24ecfcf458ef5cf5b8fb32c6e0055c1b0d908c1bb3ce9aec3dda", size = 34316, upload-time = "2026-09-25T16:07:57.742Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c2/2e/2729cd8b10ff35781820d361a5b138cfdf6c3cf8c0e74bd24b6558d29f54/pydis_core-12.0.1.tar.gz", hash = "sha256:72938a68e8b8d2fe7b1d72761d3e0eb8ddbb53b8af9de6231af5f73442873a1d", size = 39403, upload-time = "2026-12-17T11:41:31.899Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/29/1d/b52cd6ff68d033082ebe33e32ad480c069d313ee548633cabb94317baf0e/pydis_core-11.11.0-py3-none-any.whl", hash = "sha256:0561687ce38caee9b9e4039f03f293db2453ef4d06f9572fc0022feed2c78602", size = 45163, upload-time = "2026-09-25T16:07:58.61Z" },
+    { url = "https://files.pythonhosted.org/packages/a1/10/a6d4418e2819c41e49355e30ed6c430f9c80a67df2fea9debe310ce764e0/pydis_core-12.0.1-py3-none-any.whl", hash = "sha256:a0bf4958bc3e73fb9f4d6d010a64e792e33fdcb8635779df882e7e0024b1bd90", size = 48649, upload-time = "2026-12-17T11:41:30.78Z" },
 ]
 
 [package.optional-dependencies]

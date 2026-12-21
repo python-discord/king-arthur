@@ -7,7 +7,7 @@ authors = [
 license = {text = "MIT"}
 requires-python = "~=3.14.0"
 dependencies = [
-    "pydis-core[voice]==11.11.0",
+    "pydis-core[voice]==12.0.1",
     "asyncssh==2.24.2",
     "audioop-lts==0.3.1",
     "beautifulsoup4==4.15.0",
